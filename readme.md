@@ -31,6 +31,12 @@ AI-assisted test automation with Playwright, Appium and pytest for Web, API, And
 
 [Web UI 与 API 工程指南](web-api-agent-tests/README.md)
 
+### 从一条 API 用例追到失败证据
+
+进入 `web-api-agent-tests`，运行 `npm run test:api -- -g API-003`。打开用例，找出请求路径和断言，再从同文件找到创建后查询成功的用例。
+
+不存在的任务应返回 404。报告里的失败步骤应能指向请求或断言中的具体一项。 [查看相关代码或说明](web-api-agent-tests/tests/api/todos.spec.ts)
+
 ## 项目定位
 
 本项目为测试团队提供可阅读、可修改、可迁移的工程基线，适合搭建新项目自动化、统一 UI/API 测试规范，以及验证 Agent 辅助测试的团队协作方式。
