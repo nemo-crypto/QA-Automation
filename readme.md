@@ -24,6 +24,10 @@ AI-assisted test automation with Playwright, Appium and pytest for Web, API, And
 - [移动端测试框架](mobile-agent-tests/README.md)
 <!-- END project-discovery -->
 
+## 第一次动手
+
+先从仓库根目录进入 `web-api-agent-tests`。安装依赖后运行 `npm run test:api`，用终端里的通过数和退出码判断结果。再装 Chromium，体验浏览器用例和报告。这样可以独立判断 API、浏览器和移动设备三套环境各自是否就绪。[Web UI 与 API 工程指南](web-api-agent-tests/README.md)
+
 ## 项目定位
 
 本项目为测试团队提供可阅读、可修改、可迁移的工程基线，适合搭建新项目自动化、统一 UI/API 测试规范，以及验证 Agent 辅助测试的团队协作方式。
