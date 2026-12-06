@@ -26,7 +26,10 @@ AI-assisted test automation with Playwright, Appium and pytest for Web, API, And
 
 ## 第一次动手
 
-先从仓库根目录进入 `web-api-agent-tests`。安装依赖后运行 `npm run test:api`，用终端里的通过数和退出码判断结果。再装 Chromium，体验浏览器用例和报告。这样可以独立判断 API、浏览器和移动设备三套环境各自是否就绪。[Web UI 与 API 工程指南](web-api-agent-tests/README.md)
+1. 在 `web-api-agent-tests` 运行 `npm run test:api`。先读 `tests/api/todos.spec.ts` 里创建待办与查询待办的断言，区分响应状态和响应字段各检查了什么。
+2. 如果 API 检查通过而 UI 用例失败，先核对 Chromium 是否安装，再打开 Playwright 报告查看第一个失败步骤。App 工程可先独立跑框架检查。
+
+[Web UI 与 API 工程指南](web-api-agent-tests/README.md)
 
 ## 项目定位
 
